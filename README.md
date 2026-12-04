@@ -16,7 +16,11 @@ Built by **[TheCyberSeal](https://www.thecyberseal.com/)**.
 | IFSC code | `AAAA0XXXXXX` format | Tentative |
 
 Checksums cut out most of the false positives that plain regex tools produce, such as order IDs and timestamps that look like Aadhaar numbers.
+## Screenshots
 
+![Proxy history highlighting](proxy-history.png)
+
+![Indian PII tab](pii-tab.png)
 ## Features
 
 - **Works in Burp Suite Community Edition.** Matching Proxy history entries are highlighted (red for strong matches, orange for weaker ones) with a note such as `PII: AADHAAR x2, PAN x1`.
